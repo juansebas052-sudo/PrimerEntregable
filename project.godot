@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Entregable1.1"
-run/main_scene="uid://xtckltgfu8b5"
+run/main_scene="uid://cfx0o1t2dfk6q"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
